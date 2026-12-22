@@ -9,7 +9,7 @@ resolution-markers = [
 
 [[package]]
 name = "agent-framework-core"
-version = "1.28.0"
+version = "1.29.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "msgspec" },
@@ -20,9 +20,9 @@ dependencies = [
     { name = "regex" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/25/fd/b7542e6a35aa2e83d85af76772732d397b14637a31ddbf2881298832834a/agent_framework_core-1.28.0.tar.gz", hash = "sha256:8402a5d0c7da8c5bfc6c24c7c2fc3295a84c399de3308d933310e04f5df3f3f9", size = 857025, upload-time = "2026-12-15T21:07:05.04Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fa/2b/075148887930dfe9bcc322e8121520ac07e9243fbd28d2a95644e631d210/agent_framework_core-1.29.0.tar.gz", hash = "sha256:e5e298539e01c0dfb19ba0f425dfbba558ceebccd1d1b57d9350d334d3fc81b8", size = 869833, upload-time = "2026-12-18T16:31:04.846Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/f4/4c40b248ae3f4e29cdbf1a532c48ad42e68cc8fce020db45a1bc6c6520d6/agent_framework_core-1.28.0-py3-none-any.whl", hash = "sha256:bd2143854248e10b8a46c24586e585661cc14f6b8598b57fe2523e9fe45f01d5", size = 918698, upload-time = "2026-12-15T21:07:25.997Z" },
+    { url = "https://files.pythonhosted.org/packages/4d/66/0df9a263c4a995fa1bc6b65c8786b75c19aca983600e3a01993e756e3802/agent_framework_core-1.29.0-py3-none-any.whl", hash = "sha256:aee12a887e0b27e19e317808a779d32c39eaf57502dc42d46eb8aa744b54db77", size = 932412, upload-time = "2026-12-18T16:31:17.39Z" },
 ]
 
 [[package]]
