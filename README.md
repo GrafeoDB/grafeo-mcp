@@ -9,6 +9,7 @@
 [![codecov](https://codecov.io/gh/GrafeoDB/grafeo-mcp/graph/badge.svg)](https://codecov.io/gh/GrafeoDB/grafeo-mcp)
 [![PyPI](https://img.shields.io/pypi/v/grafeo-mcp.svg)](https://pypi.org/project/grafeo-mcp/)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/GrafeoDB/grafeo-mcp/blob/main/LICENSE)
+[![MCPRush](https://img.shields.io/badge/MCPRush-grafeo--mcp-blue.svg)](https://mcprush.com/to/grafeo-mcp?ref=badge)
 
 MCP server that exposes [GrafeoDB](https://grafeo.dev/), an embedded graph database, to AI agents via the [Model Context Protocol](https://modelcontextprotocol.io/).
 
